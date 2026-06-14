@@ -1,0 +1,14 @@
+# Ignore python virtual environments
+.venv/
+venv/
+env/
+
+# Ignore Python runtime cache
+__pycache__/
+*.pyc
+
+# Ignore local VS Code settings
+.vscode/
+
+# Ignore local generated keys (if you don't want your private keys on GitHub)
+private_key.pem
